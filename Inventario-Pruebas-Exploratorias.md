@@ -1,8 +1,8 @@
 # Escenario de pruebas ejecutados
 |Identificador de la prueba | Fecha (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Enlace a Video de Prueba | Errores Encontrados (Id incidencia) |
 |---------------------|------------------------------|------------|--------------|--------------|------------------|----------------------|---------|-------|
-| PM001 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Positiva | Hacer Login con credenciales correctas | | |
-| PM002 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con email sin formato y password correcto | | |
+| PM001 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Positiva | Hacer Login con credenciales correctas |[video](https://drive.google.com/file/d/12Vmq4Wr74InsfTO0Zmnv-40kI9S_7BNb/view?usp=sharing) | |
+| PM002 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con email sin formato y password correcto | [video](https://drive.google.com/file/d/1Gxv67DbMe2BPEb0WRdOwJmki-RUSjCmW/view?usp=sharing)| |
 | PM003 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con email correcto y password vacío | | |
 | PM004 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con email vacío y password correcto | | |
 | PM005 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con credenciales vacias | | |
