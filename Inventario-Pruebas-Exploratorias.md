@@ -10,4 +10,4 @@
 | PM007 | 27/05/2023 | LUZ STELLA OCHOA | Crear Post  | Funcional | Mix  | Crear Post con título y sin  detalle | | |
 | PM008 | 27/05/2023 | LUZ STELLA OCHOA | Crear Post  | Funcional | Mix  | Crear Post sin título y con  detalle | | |
 | PM009 | 27/05/2023 | LUZ STELLA OCHOA | Crear Post  | Funcional | Negativo | Crear Post con título vacío y detalle vacío | | |
-| PM0010 | 27/05/2023 | LUZ STELLA OCHOA | Recuperar Password | Funcional | Positivo  | Recuperar contraseña con el email correcto | | |
+| PM0010 | 27/05/2023 | LUZ STELLA OCHOA | Recuperar Password | Funcional | Positivo  | Recuperar contraseña con el email correcto | | #5|
