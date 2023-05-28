@@ -3,3 +3,4 @@
 |-----------------------------------|--------------------------------|-------------------------------------|---------------------------------|
 |                                   | Establecer expectativas claras sobre horarios y responsabilidades desde el inicio.|| La comunicación efectiva y la responsabilidad compartida en el equipo.|
 | |Asegurar que todos estén al tanto de los avances y desafíos|| Los desafíos del equipo en cuanto a horarios diferentes y responsabilidad individual.|
+||| Mejorar la comunicación y la responsabilidad individual dentro del equipo.|
