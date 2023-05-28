@@ -1,6 +1,13 @@
 # Escenario de pruebas ejecutados
 |Identificador de la prueba | Fecha(dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Enlace a Video de Prueba | Errores Encontrados (Id incidencia) |
 |---------------------|------------------------------|------------|--------------|--------------|------------------|----------------------|---------|-------|
-| PM001| 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Positiva | Hacer Login con credenciales correctas | | |
+| PM001 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Positiva | Hacer Login con credenciales correctas | | |
 | PM002 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con email sin formato y password correcto | | |
 | PM003 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con email correcto y password vacío | | |
+| PM004 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con email vacío y password correcto | | |
+| PM005 | 27/05/2023 | LUZ STELLA OCHOA | Hacer Login | Funcional | Mix | Hacer Login con credenciales vacias | | |
+| PM006 | 27/05/2023 | LUZ STELLA OCHOA | Crear Post  | Funcional | Positivo | Crear Post con título y detalle| | |
+| PM007 | 27/05/2023 | LUZ STELLA OCHOA | Crear Post  | Funcional | Mix  | Crear Post con título y sin  detalle | | |
+| PM008 | 27/05/2023 | LUZ STELLA OCHOA | Crear Post  | Funcional | Mix  | Crear Post sin título y con  detalle | | |
+| PM009 | 27/05/2023 | LUZ STELLA OCHOA | Crear Post  | Funcional | Negativo | Crear Post con título vacío y detalle vacío | | |
+| PM0010 | 27/05/2023 | LUZ STELLA OCHOA | Recuperar Password | Funcional | Positivo  | Recuperar contraseña con el email correcto | | |
