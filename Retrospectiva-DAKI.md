@@ -4,5 +4,5 @@
 | el no tener una comunicación constante y las reuniones de sincronización para compartir conocimientos y abordar problemas.                                  | Establecer expectativas claras sobre horarios y responsabilidades desde el inicio.| El seguir siendo persistentes en mejorar el aprendizaje. | La comunicación efectiva y la responsabilidad compartida en el equipo.|
 | |Asegurar que todos estén al tanto de los avances y desafíos|| Los desafíos del equipo en cuanto a horarios diferentes y responsabilidad individual.|
 ||Tomar decisiones a tiempo que mejores el avance de las actividades.|| Mejorar la comunicación y la responsabilidad individual dentro del equipo.|
-|||| Fomentar una mayor responsabilidad y compromiso individual en la realización de las tareas asignadas.|
-|| Ajustar los horarios de trabajo y encontrar soluciones que funcionen para todos los miembros del equipo.|||
+||Ajustar los horarios de trabajo y encontrar soluciones que funcionen para todos los miembros del equipo.|| Fomentar una mayor responsabilidad y compromiso individual en la realización de las tareas asignadas.|
+|| |||
