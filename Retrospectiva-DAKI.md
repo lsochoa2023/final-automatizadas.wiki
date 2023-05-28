@@ -5,4 +5,4 @@
 | El hacer equipo con personas que no tengan la misma disponibilidad de horario. |Asegurar que todos estén al tanto de los avances y desafíos| El no desaprovechar el tiempo libre para invertirlo en el desarrollo de las actividades.| Los desafíos del equipo en cuanto a horarios diferentes y responsabilidad individual.|
 | El no parar a tiempo el trabajo con personas con falta de responsabilidad. |Tomar decisiones a tiempo que mejores el avance de las actividades.|| Mejorar la comunicación y la responsabilidad individual dentro del equipo.|
 ||Ajustar los horarios de trabajo y encontrar soluciones que funcionen para todos los miembros del equipo.|| Fomentar una mayor responsabilidad y compromiso individual en la realización de las tareas asignadas.|
-||Tener un equilibrio adecuado entre la flexibilidad y la responsabilidad en el equipo. |||
+||Tener un equilibrio adecuado entre la flexibilidad y la responsabilidad en el equipo. ||Planear mejor los horarios de estudio.|
