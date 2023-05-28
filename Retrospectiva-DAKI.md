@@ -5,3 +5,4 @@
 | |Asegurar que todos estén al tanto de los avances y desafíos|| Los desafíos del equipo en cuanto a horarios diferentes y responsabilidad individual.|
 ||Tomar decisiones a tiempo que mejores el avance de las actividades.|| Mejorar la comunicación y la responsabilidad individual dentro del equipo.|
 |||| Fomentar una mayor responsabilidad y compromiso individual en la realización de las tareas asignadas.|
+|| Ajustar los horarios de trabajo y encontrar soluciones que funcionen para todos los miembros del equipo.|||
