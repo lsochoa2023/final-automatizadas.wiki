@@ -6,3 +6,4 @@
 | El no parar a tiempo el trabajo con personas con falta de responsabilidad. |Tomar decisiones a tiempo que mejores el avance de las actividades.|| Mejorar la comunicación y la responsabilidad individual dentro del equipo.|
 ||Ajustar los horarios de trabajo y encontrar soluciones que funcionen para todos los miembros del equipo.|| Fomentar una mayor responsabilidad y compromiso individual en la realización de las tareas asignadas.|
 ||Tener un equilibrio adecuado entre la flexibilidad y la responsabilidad en el equipo. ||Planear mejor los horarios de estudio.|
+| | Implementar una política clara de responsabilidad y rendimiento individual, estableciendo expectativas y consecuencias para los incumplimientos.| | |
